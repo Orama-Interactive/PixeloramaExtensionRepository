@@ -63,5 +63,7 @@
 // Tags used so far: (it's good practice to mention new Tags here, prefferably in alphabetical order)
 // Analytics, Animation, Discord, Export, Fonts, Image Effect, Materials, Palettes, Reference, Scripting, Shortcuts, Spritesheet, Tool, Tutorial, UI, 3D
 
+[["name", "PixeloramaMCP"], ["version", 0.1], ["sha256", "ec6c1b8008a39d04144a5acaf4883eb598ae088b26416c7dafb7f7b874d25dfe"], ["description", "MCP bridge for automating Pixelorama through Claude Code or any MCP client. 107 tools: drawing, layers, animation, effects, tilemaps, brushes, export and more."], ["readme", "https://github.com/VolkovIlia/Pixelorama-mcp/blob/main/README.md"], ["tags", "Tool", "AI", "Automation"], ["thumbnail", "https://github.com/VolkovIlia/Pixelorama-mcp/raw/main/demo/house_birds.png"], ["download_link", "https://github.com/VolkovIlia/Pixelorama-mcp/releases/download/v0.1.0/PixeloramaMCP.pck"]]
+
 // Template for adding new entry:
 //[["name", ""], ["version", 0.0], ["sha256", ""], ["description", ""], ["readme", ""], ["tags", ""], ["thumbnail", ""], ["download_link", ""]]
