@@ -60,6 +60,10 @@
 
 [["name", "PBRToolkit"], ["version", 1.0], ["sha256", "6ec72f12903d0edd10aa68d7b772b4e3882934005a820d138697f0aa91c5df0f"], ["description", "Create PBR (Physically Based Rendering) assets and preview them in realtime."], ["readme", "https://github.com/anti-matt-er/Pixelorama-PBR-Toolkit/blob/master/README.md"], ["tags", "Materials", "Export", "3D"], ["thumbnail", "https://raw.githubusercontent.com/anti-matt-er/Pixelorama-PBR-Toolkit/refs/heads/master/src/Extensions/PBRToolkit/assets/icon/icon.png"], ["download_link", "https://github.com/anti-matt-er/Pixelorama-PBR-Toolkit/releases/download/1.0/PBRToolkit.pck"]]
 
+[["name", "Pixel3D"], ["version", 0.1], ["sha256", "24b194494332788f019c8c4c9ae8e2aaf5412ec077c02a2fa7f932287fabe9ac"], ["description", "A pixel-art 3D modeling workspace for Pixelorama: build models from primitives, shade them with palette ramps, outline them, and send the render (or a turntable) straight into your project."], ["readme", "https://github.com"], ["tags", "3D", "Modeling", "Export"], ["thumbnail", "https://githubusercontent.com"], ["download_link", "https://github.com"]]
+
+
+
 // Tags used so far: (it's good practice to mention new Tags here, prefferably in alphabetical order)
 // Analytics, Animation, Discord, Export, Fonts, Image Effect, Materials, Palettes, Reference, Scripting, Shortcuts, Spritesheet, Tool, Tutorial, UI, 3D
 
